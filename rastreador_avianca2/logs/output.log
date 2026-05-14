@@ -1,0 +1,77 @@
+2026-05-14 10:59:00  INFO      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-14 10:59:00  INFO        RASTREADOR DE TIQUETES AVIANCA — CLO → MAD
+2026-05-14 10:59:00  INFO      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-14 10:59:00  INFO        Revisión diaria:    06:00
+2026-05-14 10:59:00  INFO        Alerta si BAJA de:  €535.00
+2026-05-14 10:59:00  INFO        Alerta si SUBE de:  €700.00
+2026-05-14 10:59:00  INFO        Presiona Ctrl+C para detener.
+2026-05-14 10:59:00  INFO      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2026-05-14 10:59:00  INFO      ====================================================
+2026-05-14 10:59:00  INFO        INICIANDO REVISIÓN DE PRECIO
+2026-05-14 10:59:00  INFO      ====================================================
+2026-05-14 10:59:00  INFO      Abriendo Chrome... (aparecerá una ventana brevemente, es normal)
+2026-05-14 10:59:02  INFO      patching driver executable /Users/sebastianquiceno/Library/Application Support/undetected_chromedriver/undetected_chromedriver
+2026-05-14 10:59:06  ERROR     Error inesperado: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.97)
+Stacktrace:
+0   undetected_chromedriver             0x00000001008c4988 undetected_chromedriver + 6842760
+1   undetected_chromedriver             0x00000001008bbffa undetected_chromedriver + 6807546
+2   undetected_chromedriver             0x00000001002acad5 undetected_chromedriver + 453333
+3   undetected_chromedriver             0x000000010027fd98 undetected_chromedriver + 269720
+4   undetected_chromedriver             0x000000010032ed78 undetected_chromedriver + 986488
+5   undetected_chromedriver             0x0000000100349165 undetected_chromedriver + 1093989
+6   undetected_chromedriver             0x00000001002f3ea4 undetected_chromedriver + 745124
+7   undetected_chromedriver             0x00000001002f4c51 undetected_chromedriver + 748625
+8   undetected_chromedriver             0x000000010087c6a7 undetected_chromedriver + 6547111
+9   undetected_chromedriver             0x0000000100880a94 undetected_chromedriver + 6564500
+10  undetected_chromedriver             0x000000010085c45a undetected_chromedriver + 6415450
+11  undetected_chromedriver             0x0000000100881518 undetected_chromedriver + 6567192
+12  undetected_chromedriver             0x000000010084b830 undetected_chromedriver + 6346800
+13  undetected_chromedriver             0x00000001008a8a38 undetected_chromedriver + 6728248
+14  undetected_chromedriver             0x00000001008a8bcc undetected_chromedriver + 6728652
+15  undetected_chromedriver             0x00000001008bbc11 undetected_chromedriver + 6806545
+16  libsystem_pthread.dylib             0x00007ff808a9ae59 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff808a96857 thread_start + 15
+Traceback (most recent call last):
+  File "/Users/sebastianquiceno/Documents/rastreador_avianca 2/src/scraper.py", line 86, in obtener_precio
+    driver.get(FLIGHT_URL)
+    ~~~~~~~~~~^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/undetected_chromedriver/__init__.py", line 665, in get
+    return super().get(url)
+           ~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 356, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 347, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.97)
+Stacktrace:
+0   undetected_chromedriver             0x00000001008c4988 undetected_chromedriver + 6842760
+1   undetected_chromedriver             0x00000001008bbffa undetected_chromedriver + 6807546
+2   undetected_chromedriver             0x00000001002acad5 undetected_chromedriver + 453333
+3   undetected_chromedriver             0x000000010027fd98 undetected_chromedriver + 269720
+4   undetected_chromedriver             0x000000010032ed78 undetected_chromedriver + 986488
+5   undetected_chromedriver             0x0000000100349165 undetected_chromedriver + 1093989
+6   undetected_chromedriver             0x00000001002f3ea4 undetected_chromedriver + 745124
+7   undetected_chromedriver             0x00000001002f4c51 undetected_chromedriver + 748625
+8   undetected_chromedriver             0x000000010087c6a7 undetected_chromedriver + 6547111
+9   undetected_chromedriver             0x0000000100880a94 undetected_chromedriver + 6564500
+10  undetected_chromedriver             0x000000010085c45a undetected_chromedriver + 6415450
+11  undetected_chromedriver             0x0000000100881518 undetected_chromedriver + 6567192
+12  undetected_chromedriver             0x000000010084b830 undetected_chromedriver + 6346800
+13  undetected_chromedriver             0x00000001008a8a38 undetected_chromedriver + 6728248
+14  undetected_chromedriver             0x00000001008a8bcc undetected_chromedriver + 6728652
+15  undetected_chromedriver             0x00000001008bbc11 undetected_chromedriver + 6806545
+16  libsystem_pthread.dylib             0x00007ff808a9ae59 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff808a96857 thread_start + 15
+
+2026-05-14 10:59:06  WARNING   ⚠️  No se pudo obtener el precio hoy. Reintentará mañana.
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-_lcts705'}
+  warnings.warn(
